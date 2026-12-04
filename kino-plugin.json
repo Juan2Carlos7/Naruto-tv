@@ -1,1 +1,109 @@
-{"id":"theme-avengers-doomsday","name":"Avengers Doomsday","version":"1.1.0","apiVersion":26,"entry":"plugin.js","description":"Temas oscuros Avengers Doomsday: verde metalico, oro real y vacio violeta","hosts":[],"categories":["themes"],"appThemes":[{"id":"doomsday","name":{"es":"Avengers Doomsday Verde","en":"Avengers Doomsday Green"},"experience":"full","pluginColors":"respect","colors":{"accent":"#2EE59D","onAccent":"#02110B","background":"#050807","surface":"#0E1512","surfaceHigh":"#17211C","textPrimary":"#EAF2EE","textSecondary":"#A9B8B1","focus":"#CFFFEA","onFocus":"#02110B","outline":"#26382F","border":"#2EE59D","railPanel":"#09100D","placeholderTop":"#17211C","placeholderBottom":"#0E1512","success":"#2EE59D","warning":"#FFC247","error":"#FF4D5E","favorite":"#FFC247","scrim":"#000000"},"background":{"type":"gradient","colors":["#050807","#0B1A14","#14120A"],"angle":160},"shape":{"cardRadius":10,"channelRadius":10,"buttonRadius":8,"chipRadius":14,"dialogRadius":14,"inputRadius":8,"heroRadius":14,"railItemRadius":10,"cardBorder":1,"dialogBorder":2,"menuBorder":1,"headerBorder":1,"panelBorder":1},"typography":{"scale":1.05,"titleScale":1.1,"bodyScale":1},"tv":{"typography":{"scale":1}},"elevation":{"cardShadow":0.6,"dialogShadow":0.8,"heroScrim":0.7},"motion":{"focusZoom":1.06,"crossfadeMs":350,"heroDrift":"on"},"player":{"buttonScale":1.1,"playButtonScale":1.3,"seekBarScale":1.3,"labelScale":1,"buttonShape":"circle"},"style":{"gloss":0.5},"layout":{"hero":"framed","rail":"floating"},"surfaces":{"button":{"fill":{"type":"gradient","colors":["#4DF5B4","#1FC983"],"angle":180},"stroke":{"width":1,"color":"#B8FFE3"}},"buttonGhost":{"fill":{"type":"solid","color":"#101A16"},"stroke":{"width":1,"color":"#2A4A3D"}},"navItem":{"stroke":{"width":0.5,"color":"#1E332A"}},"navActive":{"fill":{"type":"solid","color":"#0C2218"},"stroke":{"width":1.5,"color":"#2EE59D"},"glow":{"color":"#2EE59D","radius":10,"alpha":0.5}},"rail":{"fill":{"type":"solid","color":"#08100D"},"stroke":{"width":1,"color":"#1E3A2E"}},"iconButton":{"stroke":{"width":1,"color":"#2EE59D"}},"card":{"glow":{"color":"#2EE59D","radius":8,"alpha":0.18}},"cardFocus":{"stroke":{"width":2,"color":"#CFFFEA"},"glow":{"color":"#2EE59D","radius":16,"alpha":0.55}},"focus":{"stroke":{"width":2,"color":"#CFFFEA"},"glow":{"color":"#2EE59D","radius":10,"alpha":0.4}},"hero":{"stroke":{"width":1.5,"gradient":{"type":"gradient","colors":["#2EE59D","#FFC247"],"angle":135}},"glow":{"color":"#2EE59D","radius":18,"alpha":0.3}},"progress":{"fill":{"type":"gradient","colors":["#2EE59D","#FFC247"],"angle":0}}},"adjustable":{"colors.accent":{"swatches":["#2EE59D","#FFC247","#8E6BFF","#4DB8FF","#FF5A5A","#FF8A3D"]},"colors.focus":{"swatches":["#CFFFEA","#FFFFFF","#FFE9B8","#DCD0FF"]},"shape.cardRadius":{"min":0,"max":24},"shape.buttonRadius":{"min":0,"max":28},"shape.heroRadius":{"min":0,"max":32},"shape.cardBorder":{"min":0,"max":3},"typography.scale":{"min":0.9,"max":1.25},"elevation.cardShadow":{"min":0,"max":1},"motion.focusZoom":{"min":1,"max":1.12},"player.buttonScale":{"min":0.9,"max":1.3},"player.seekBarScale":{"min":1,"max":1.8},"background":true},"logo":{"wordmark":{"size":[200,52],"paths":[{"d":"M7 0H13L5 22H0Z M7 0H13L20 22H15Z M5 14H15V18H5Z M25 0H30L37 22H33Z M40 0H45L37 22H33Z M50 0H55V22H50Z M50 0H70V5H50Z M50 9H67V13H50Z M50 17H70V22H50Z M75 0H80V22H75Z M90 0H95V22H90Z M75 0H80L95 22H90Z M100 0H120V5H100Z M100 0H105V22H100Z M100 17H120V22H100Z M115 11H120V22H115Z M110 11H120V15H110Z M125 0H130V22H125Z M125 0H145V5H125Z M125 9H142V13H125Z M125 17H145V22H125Z M150 0H155V22H150Z M150 0H170V5H150Z M165 0H170V12H165Z M150 9H170V13H150Z M157 12H163L170 22H164Z M175 0H195V5H175Z M175 0H180V11H175Z M175 9H195V13H175Z M190 11H195V22H190Z M175 17H195V22H175Z","fill":"textPrimary"},{"d":"M0 30H5V52H0Z M0 30H14V35H0Z M0 47H14V52H0Z M14 30L20 36V46L14 52Z M25 30H45V35H25Z M25 47H45V52H25Z M25 30H30V52H25Z M40 30H45V52H40Z M50 30H70V35H50Z M50 47H70V52H50Z M50 30H55V52H50Z M65 30H70V52H65Z M75 30H80V52H75Z M90 30H95V52H90Z M75 30H80L87 43H83Z M90 30H95L87 43H83Z M100 30H120V35H100Z M100 30H105V41H100Z M100 39H120V43H100Z M115 41H120V52H115Z M100 47H120V52H100Z M125 30H130V52H125Z M125 30H139V35H125Z M125 47H139V52H125Z M139 30L145 36V46L139 52Z M157 30H163L155 52H150Z M157 30H163L170 52H165Z M155 44H165V48H155Z M175 30H180L187 41H183Z M190 30H195L187 41H183Z M183 41H187V52H183Z","fill":"accent"}]},"mark":{"size":[30,30],"paths":[{"d":"M15 0L30 15L15 30L0 15Z","fill":"accent"},{"d":"M15 7L23 15L15 23L7 15Z","fill":"onAccent"}]},"decor":{"paths":[{"d":"M-60 -105L-60 -150L-30 -125L0 -165L30 -125L60 -150L60 -105Z","fill":"accent"}]}}},{"id":"doomsday-gold","name":{"es":"Avengers Doomsday Oro","en":"Avengers Doomsday Gold"},"experience":"full","pluginColors":"respect","colors":{"accent":"#FFC247","onAccent":"#1A1100","background":"#0A0805","surface":"#16110A","surfaceHigh":"#231A0E","textPrimary":"#F6F0E6","textSecondary":"#BDB09A","focus":"#FFE9B8","onFocus":"#1A1100","outline":"#3D2F18","border":"#FFC247","railPanel":"#100C07","placeholderTop":"#231A0E","placeholderBottom":"#16110A","success":"#2EE59D","warning":"#FFC247","error":"#FF4D5E","favorite":"#FF6A3D","scrim":"#000000"},"background":{"type":"gradient","colors":["#0A0805","#1F1608","#0A0805"],"angle":170},"shape":{"cardRadius":12,"channelRadius":12,"buttonRadius":10,"chipRadius":16,"dialogRadius":16,"inputRadius":10,"heroRadius":16,"railItemRadius":12,"cardBorder":1,"dialogBorder":2,"menuBorder":1,"headerBorder":1,"panelBorder":1},"typography":{"scale":1.05,"titleScale":1.1,"bodyScale":1},"tv":{"typography":{"scale":1}},"elevation":{"cardShadow":0.6,"dialogShadow":0.8,"heroScrim":0.7},"motion":{"focusZoom":1.06,"crossfadeMs":350,"heroDrift":"on"},"player":{"buttonScale":1.1,"playButtonScale":1.3,"seekBarScale":1.3,"labelScale":1,"buttonShape":"circle"},"style":{"gloss":0.5},"layout":{"hero":"framed","rail":"floating"},"surfaces":{"button":{"fill":{"type":"gradient","colors":["#FFD26B","#E5A524"],"angle":180},"stroke":{"width":1,"color":"#FFEBB8"}},"buttonGhost":{"fill":{"type":"solid","color":"#1C150B"},"stroke":{"width":1,"color":"#4A3A1E"}},"navItem":{"stroke":{"width":0.5,"color":"#33270F"}},"navActive":{"fill":{"type":"solid","color":"#241A08"},"stroke":{"width":1.5,"color":"#FFC247"},"glow":{"color":"#FFC247","radius":10,"alpha":0.5}},"rail":{"fill":{"type":"solid","color":"#0E0A05"},"stroke":{"width":1,"color":"#3D2F18"}},"iconButton":{"stroke":{"width":1,"color":"#FFC247"}},"card":{"glow":{"color":"#FFC247","radius":8,"alpha":0.18}},"cardFocus":{"stroke":{"width":2,"color":"#FFE9B8"},"glow":{"color":"#FFC247","radius":16,"alpha":0.55}},"focus":{"stroke":{"width":2,"color":"#FFE9B8"},"glow":{"color":"#FFC247","radius":10,"alpha":0.4}},"hero":{"stroke":{"width":1.5,"gradient":{"type":"gradient","colors":["#FFC247","#FF6A3D"],"angle":135}},"glow":{"color":"#FFC247","radius":18,"alpha":0.3}},"progress":{"fill":{"type":"gradient","colors":["#FFC247","#FF6A3D"],"angle":0}}},"adjustable":{"colors.accent":{"swatches":["#FFC247","#2EE59D","#8E6BFF","#4DB8FF","#FF5A5A","#FF8A3D"]},"colors.focus":{"swatches":["#FFE9B8","#FFFFFF","#CFFFEA","#DCD0FF"]},"shape.cardRadius":{"min":0,"max":24},"shape.buttonRadius":{"min":0,"max":28},"shape.heroRadius":{"min":0,"max":32},"shape.cardBorder":{"min":0,"max":3},"typography.scale":{"min":0.9,"max":1.25},"elevation.cardShadow":{"min":0,"max":1},"motion.focusZoom":{"min":1,"max":1.12},"player.buttonScale":{"min":0.9,"max":1.3},"player.seekBarScale":{"min":1,"max":1.8},"background":true},"logo":{"wordmark":{"size":[200,52],"paths":[{"d":"M7 0H13L5 22H0Z M7 0H13L20 22H15Z M5 14H15V18H5Z M25 0H30L37 22H33Z M40 0H45L37 22H33Z M50 0H55V22H50Z M50 0H70V5H50Z M50 9H67V13H50Z M50 17H70V22H50Z M75 0H80V22H75Z M90 0H95V22H90Z M75 0H80L95 22H90Z M100 0H120V5H100Z M100 0H105V22H100Z M100 17H120V22H100Z M115 11H120V22H115Z M110 11H120V15H110Z M125 0H130V22H125Z M125 0H145V5H125Z M125 9H142V13H125Z M125 17H145V22H125Z M150 0H155V22H150Z M150 0H170V5H150Z M165 0H170V12H165Z M150 9H170V13H150Z M157 12H163L170 22H164Z M175 0H195V5H175Z M175 0H180V11H175Z M175 9H195V13H175Z M190 11H195V22H190Z M175 17H195V22H175Z","fill":"textPrimary"},{"d":"M0 30H5V52H0Z M0 30H14V35H0Z M0 47H14V52H0Z M14 30L20 36V46L14 52Z M25 30H45V35H25Z M25 47H45V52H25Z M25 30H30V52H25Z M40 30H45V52H40Z M50 30H70V35H50Z M50 47H70V52H50Z M50 30H55V52H50Z M65 30H70V52H65Z M75 30H80V52H75Z M90 30H95V52H90Z M75 30H80L87 43H83Z M90 30H95L87 43H83Z M100 30H120V35H100Z M100 30H105V41H100Z M100 39H120V43H100Z M115 41H120V52H115Z M100 47H120V52H100Z M125 30H130V52H125Z M125 30H139V35H125Z M125 47H139V52H125Z M139 30L145 36V46L139 52Z M157 30H163L155 52H150Z M157 30H163L170 52H165Z M155 44H165V48H155Z M175 30H180L187 41H183Z M190 30H195L187 41H183Z M183 41H187V52H183Z","fill":"accent"}]},"mark":{"size":[30,30],"paths":[{"d":"M15 0L30 15L15 30L0 15Z","fill":"accent"},{"d":"M15 7L23 15L15 23L7 15Z","fill":"onAccent"}]},"decor":{"paths":[{"d":"M-60 -105L-60 -150L-30 -125L0 -165L30 -125L60 -150L60 -105Z","fill":"accent"}]}}},{"id":"doomsday-void","name":{"es":"Avengers Doomsday Vacio","en":"Avengers Doomsday Void"},"experience":"full","pluginColors":"respect","colors":{"accent":"#8E6BFF","onAccent":"#05010F","background":"#06040D","surface":"#110C20","surfaceHigh":"#1B1432","textPrimary":"#EFEAFF","textSecondary":"#B5AED0","focus":"#DCD0FF","onFocus":"#05010F","outline":"#34285A","border":"#8E6BFF","railPanel":"#0B0717","placeholderTop":"#1B1432","placeholderBottom":"#110C20","success":"#2EE59D","warning":"#FFC247","error":"#FF4D5E","favorite":"#FF5AA5","scrim":"#000000"},"background":{"type":"gradient","colors":["#06040D","#160B33","#06040D"],"angle":165},"shape":{"cardRadius":14,"channelRadius":14,"buttonRadius":20,"chipRadius":20,"dialogRadius":20,"inputRadius":12,"heroRadius":20,"railItemRadius":14,"cardBorder":1,"dialogBorder":2,"menuBorder":1,"headerBorder":1,"panelBorder":1},"typography":{"scale":1.05,"titleScale":1.1,"bodyScale":1},"tv":{"typography":{"scale":1}},"elevation":{"cardShadow":0.7,"dialogShadow":0.9,"heroScrim":0.75},"motion":{"focusZoom":1.07,"crossfadeMs":400,"heroDrift":"on"},"player":{"buttonScale":1.1,"playButtonScale":1.3,"seekBarScale":1.3,"labelScale":1,"buttonShape":"circle"},"style":{"gloss":0.6},"layout":{"hero":"framed","rail":"floating"},"surfaces":{"button":{"fill":{"type":"gradient","colors":["#B79EFF","#8E6BFF"],"angle":180},"stroke":{"width":1,"color":"#E3D9FF"}},"buttonGhost":{"fill":{"type":"solid","color":"#150F29"},"stroke":{"width":1,"color":"#3E2F70"}},"navItem":{"stroke":{"width":0.5,"color":"#2A1F4D"}},"navActive":{"fill":{"type":"solid","color":"#1B1236"},"stroke":{"width":1.5,"color":"#8E6BFF"},"glow":{"color":"#8E6BFF","radius":12,"alpha":0.55}},"rail":{"fill":{"type":"solid","color":"#0A0616"},"stroke":{"width":1,"color":"#34285A"}},"iconButton":{"stroke":{"width":1,"color":"#8E6BFF"}},"card":{"glow":{"color":"#8E6BFF","radius":8,"alpha":0.2}},"cardFocus":{"stroke":{"width":2,"color":"#DCD0FF"},"glow":{"color":"#8E6BFF","radius":18,"alpha":0.6}},"focus":{"stroke":{"width":2,"color":"#DCD0FF"},"glow":{"color":"#8E6BFF","radius":10,"alpha":0.45}},"hero":{"stroke":{"width":1.5,"gradient":{"type":"gradient","colors":["#8E6BFF","#2EE59D"],"angle":135}},"glow":{"color":"#8E6BFF","radius":20,"alpha":0.35}},"progress":{"fill":{"type":"gradient","colors":["#8E6BFF","#2EE59D"],"angle":0}}},"adjustable":{"colors.accent":{"swatches":["#8E6BFF","#2EE59D","#FFC247","#4DB8FF","#FF5A5A","#FF5AA5"]},"colors.focus":{"swatches":["#DCD0FF","#FFFFFF","#CFFFEA","#FFE9B8"]},"shape.cardRadius":{"min":0,"max":24},"shape.buttonRadius":{"min":0,"max":28},"shape.heroRadius":{"min":0,"max":32},"shape.cardBorder":{"min":0,"max":3},"typography.scale":{"min":0.9,"max":1.25},"elevation.cardShadow":{"min":0,"max":1},"motion.focusZoom":{"min":1,"max":1.12},"player.buttonScale":{"min":0.9,"max":1.3},"player.seekBarScale":{"min":1,"max":1.8},"background":true},"logo":{"wordmark":{"size":[200,52],"paths":[{"d":"M7 0H13L5 22H0Z M7 0H13L20 22H15Z M5 14H15V18H5Z M25 0H30L37 22H33Z M40 0H45L37 22H33Z M50 0H55V22H50Z M50 0H70V5H50Z M50 9H67V13H50Z M50 17H70V22H50Z M75 0H80V22H75Z M90 0H95V22H90Z M75 0H80L95 22H90Z M100 0H120V5H100Z M100 0H105V22H100Z M100 17H120V22H100Z M115 11H120V22H115Z M110 11H120V15H110Z M125 0H130V22H125Z M125 0H145V5H125Z M125 9H142V13H125Z M125 17H145V22H125Z M150 0H155V22H150Z M150 0H170V5H150Z M165 0H170V12H165Z M150 9H170V13H150Z M157 12H163L170 22H164Z M175 0H195V5H175Z M175 0H180V11H175Z M175 9H195V13H175Z M190 11H195V22H190Z M175 17H195V22H175Z","fill":"textPrimary"},{"d":"M0 30H5V52H0Z M0 30H14V35H0Z M0 47H14V52H0Z M14 30L20 36V46L14 52Z M25 30H45V35H25Z M25 47H45V52H25Z M25 30H30V52H25Z M40 30H45V52H40Z M50 30H70V35H50Z M50 47H70V52H50Z M50 30H55V52H50Z M65 30H70V52H65Z M75 30H80V52H75Z M90 30H95V52H90Z M75 30H80L87 43H83Z M90 30H95L87 43H83Z M100 30H120V35H100Z M100 30H105V41H100Z M100 39H120V43H100Z M115 41H120V52H115Z M100 47H120V52H100Z M125 30H130V52H125Z M125 30H139V35H125Z M125 47H139V52H125Z M139 30L145 36V46L139 52Z M157 30H163L155 52H150Z M157 30H163L170 52H165Z M155 44H165V48H155Z M175 30H180L187 41H183Z M190 30H195L187 41H183Z M183 41H187V52H183Z","fill":"accent"}]},"mark":{"size":[30,30],"paths":[{"d":"M15 0L30 15L15 30L0 15Z","fill":"accent"},{"d":"M15 7L23 15L15 23L7 15Z","fill":"onAccent"}]},"decor":{"paths":[{"d":"M-60 -105L-60 -150L-30 -125L0 -165L30 -125L60 -150L60 -105Z","fill":"accent"}]}}}]}
+{
+  "id": "theme-kino-tv-pro-dbs",
+  "name": "Kino TV Pro - Super Aura",
+  "version": "1.1.0",
+  "apiVersion": 26,
+  "entry": "plugin.js",
+  "description": "8 temas de aura energética para Kino TV Pro: logo propio, degradados, resplandores, héroe enmarcado, riel flotante y muchas opciones de personalización.",
+  "hosts": [],
+  "categories": [
+    "themes"
+  ],
+  "capabilities": [
+    "screen"
+  ],
+  "screen": {
+    "label": "Kino TV Pro - Super Aura",
+    "labelEn": "Kino TV Pro - Super Aura",
+    "opensFrom": [
+      "settings"
+    ],
+    "settingsButton": {
+      "label": "Ver presentación",
+      "labelEn": "See presentation"
+    }
+  },
+  "appThemes": [
+    {
+      "id": "super-aura",
+      "name": "Kino TV Pro - Super Aura",
+      "colors": {
+        "accent": "#FF8A00",
+        "onAccent": "#1A0A00",
+        "background": "#050B1F",
+        "surface": "#101B3D",
+        "surfaceHigh": "#18285A",
+        "textPrimary": "#FFF4E0",
+        "textSecondary": "#B9C4E6",
+        "focus": "#FFD23F",
+        "outline": "#2D4290",
+        "railPanel": "#0B1536",
+        "border": "#FF8A00",
+        "favorite": "#FF5A1F"
+      },
+      "shape": {
+        "cardRadius": 14,
+        "channelRadius": 14,
+        "buttonRadius": 22,
+        "chipRadius": 20,
+        "dialogRadius": 20,
+        "inputRadius": 12,
+        "dialogBorder": 2,
+        "menuBorder": 1,
+        "headerBorder": 1,
+        "cardBorder": 1,
+        "panelBorder": 1,
+        "heroRadius": 20,
+        "railItemRadius": 16
+      },
+      "typography": {
+        "scale": 1.05,
+        "titleScale": 1.1
+      },
+      "elevation": {
+        "cardShadow": 0.6,
+        "dialogShadow": 0.8
+      },
+      "motion": {
+        "focusZoom": 1.08,
+        "crossfadeMs": 350
+      },
+      "player": {
+        "buttonScale": 1.1,
+        "playButtonScale": 1.3,
+        "seekBarScale": 1.3
+      },
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#000000",
+          "#FF9100",
+          "#FF0000"
+        ],
+        "angle": 215
+      },
+      "style": {
+        "gloss": 0.6
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "experience": "full",
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#FF8A00",
+            "#FFD21F",
+            "#3DDCFF",
+            "#FF5FA2"
+          ]
+        },
+        "shape.cardRadius": {
+          "min": 0,
+          "max": 32
+        }
+      }
+    }
+  ]
+}
